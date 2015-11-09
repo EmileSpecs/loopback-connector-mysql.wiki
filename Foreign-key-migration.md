@@ -1,3 +1,5 @@
+####This feature is under the _feature/foreign-key-migration_ branch.
+
 The foreign keys will be added to your MySQL database automatically for any model that uses a "belongTo" relation.
 
 You can however choose whether the database should cascade deletes or just set the foreign key to null on delete:
